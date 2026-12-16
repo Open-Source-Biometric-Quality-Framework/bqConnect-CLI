@@ -57,7 +57,8 @@
 | Flag | Description |
 | --- | --- |
 | --help | Print help info. |
-| --version, -V | Display version info. |
+| --version, -V | Display CLI version. |
+| --info | Display backend engine details. |
 | --update, -U | Update `openbq` backend service container. |
 | --uninstall | Uninstall `openbq`. |
 
